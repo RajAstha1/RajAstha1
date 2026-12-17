@@ -1,3 +1,4 @@
+
 # <div align="center">
 
 <img src="./banner.png" alt="Astha Raj - Cinematic Developer Workspace" width="100%"/>
@@ -71,35 +72,35 @@ I am a Computer Science Engineering student at Chandigarh University, passionate
 <table bordercolor="#17152E">
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 RAG MIND</h3>
-      <p><em>RAG-Based LLM Powered Chatbot</em></p>
-      <p>A document question-answering system powered by Retrieval-Augmented Generation.</p>
-      <p><b>Tech:</b> React, Node.js, Express, MongoDB, LangChain, OpenAI</p>
-      <p><b>Highlights:</b> Semantic retrieval, vector-based document chunking, context-aware responses.</p>
+      <h3>💳 PAYNEXA</h3>
+      <p><em>Payment Infrastructure</em></p>
+      <p>Designed payment infrastructure concepts focused on transaction lifecycle management and ledger-based accounting.</p>
+      <p><b>Core Focus:</b> Transaction Management, Ledger-Based Accounting</p>
+      <p><b>Highlights:</b> Idempotency, Failure Handling, Reliable Transaction Processing.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>🖐️ GRACE</h3>
-      <p><em>Gesture Recognition & Control Engine</em></p>
-      <p>An AI-powered virtual mouse and touch-free computer control system.</p>
-      <p><b>Tech:</b> Python, OpenCV, MediaPipe, PyAutoGUI</p>
-      <p><b>Highlights:</b> Real-time hand tracking, gesture-controlled clicks, system volume and brightness control.</p>
+      <h3>🔍 LUCENTRA</h3>
+      <p><em>Face/Photo Analysis & Trust Intelligence</em></p>
+      <p>Developed a face/photo analysis and trust-intelligence prototype designed to support photo investigation and structured reporting.</p>
+      <p><b>Core Focus:</b> Face/Photo Analysis, Trust Intelligence</p>
+      <p><b>Highlights:</b> Photo Investigation, Structured Reporting, Provider-Ready Search Abstraction.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>💳 FINSCORE</h3>
-      <p><em>AI-Powered Financial Scoring Platform</em></p>
-      <p>An intelligent platform for credit scoring designed around Indian microfinance.</p>
-      <p><b>Tech:</b> Next.js, TypeScript, Prisma, NextAuth, Tailwind</p>
-      <p><b>Highlights:</b> Ensemble ML models (XGBoost, CatBoost), SHAP interpretability, risk classification.</p>
+      <h3>🧠 RAGMIND</h3>
+      <p><em>RAG-Based Document Intelligence</em></p>
+      <p>Built a document intelligence assistant using Retrieval-Augmented Generation to produce context-grounded answers from documents.</p>
+      <p><b>Core Focus:</b> RAG, Document Intelligence</p>
+      <p><b>Highlights:</b> Hybrid Retrieval, Reranking, Context-Grounded Answers, Source Citations.</p>
     </td>
     <td width="50%" valign="top">
       <h3>💼 Professional Experience</h3>
-      <p><em>Technical Development Intern @ X Realty</em></p>
-      <p>Developed and maintained company software, lead-generation tools, and digital initiatives.</p>
+      <p><em>Software Developer Intern @ GoPredix</em></p>
+      <p>Contributed to application development, frontend/backend functionality, integrations and debugging.</p>
       <br/>
-      <p><em>Machine Learning Intern @ Analytical Club</em></p>
-      <p>Built and trained ML models using Python and TensorFlow on real-world datasets.</p>
+      <p><em>Web Developer @ Unvault</em></p>
+      <p>Developed full-stack web applications using the MERN stack, from requirements to deployment.</p>
     </td>
   </tr>
 </table>
